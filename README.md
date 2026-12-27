@@ -15,8 +15,8 @@ Python · SQL · Apache Airflow · Databricks · Snowflake · AWS · Azure · Do
 
 ## Featured projects
 - [Dockerized ETL/ELT Pipeline](https://github.com/Sampath1420/Dockerized-ETL-ELT-Pipeline-Postgres-GitHub-Actions) — API-to-PostgreSQL pipeline in Docker with unit tests and GitHub Actions CI
-- [Apache Airflow ETL Project](https://github.com/Sampath1420/Sample-Apache-Airflow-Projects) — scheduled weather-data ETL DAGs, containerized with Docker Compose
-- [Movie Data Pipeline](https://github.com/Sampath1420/Building-a-Simple-Movie-Data-Pipeline) — CSV + OMDb API enrichment into SQLite with caching and analytics SQL
+- [Apache Airflow ETL Project](https://github.com/Sampath1420/apache-airflow-etl-pipeline) — scheduled weather-data ETL DAGs, containerized with Docker Compose
+- [Movie Data Pipeline](https://github.com/Sampath1420/movie-data-pipeline) — CSV + OMDb API enrichment into SQLite with caching and analytics SQL
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/sampath-kumar-kayagurla/
